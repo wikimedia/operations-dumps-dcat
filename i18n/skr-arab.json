@@ -1,0 +1,15 @@
+{
+	"@metadata": {
+		"authors": [
+			"Saraiki",
+			"Tauqeerkhansurani"
+		]
+	},
+	"dataset-live-title": "براہِ راست رسائی",
+	"dataset-live-description": "ڈیٹا دا لائیو ورژن، جیڑھا اینٹیٹیز تے پراپرٹیز شامل کریندے۔ صرف غیر فرسودہ فارمیٹ تقسیم دے طور تے درج ہِن۔",
+	"dataset-dump-title": "$1 دا اینٹیٹی ڈمپ",
+	"dataset-dump-description": "ݙتی ڳئی تاریخ کیتے ساریاں اینٹیٹیز دا جامد ڈمپ۔",
+	"distribution-ld-description": "لنکڈ ڈیٹا دا اینڈ پوائنٹ۔ فارمیٹ مواد دی ڳالھ مہاڑ دے ذریعے طے تھیندے۔",
+	"distribution-api-description": "میڈیا وکی اے پی آئی دا اینڈ پوائنٹ۔ فارمیٹ \"format\" پیرامیٹر دے ذریعے ݙتا ویندے۔",
+	"distribution-dump-description": "اک $1 فائل، $2 نال کمپریس کیتی ڳئی۔"
+}

@@ -1,0 +1,14 @@
+{
+	"@metadata": {
+		"authors": [
+			"Inabat Allanova"
+		]
+	},
+	"dataset-live-title": "Tuwrıdan-tuwrı kiriw",
+	"dataset-live-description": "Maǵlıwmatlardıń janlı versiyası, obiektler hám ózgesheliklerdi óz ishine aladı. Tarqatpa sıpatında tek eskirmegen formatlar kórsetiledi.",
+	"dataset-dump-title": "$1 obiekt nusqası",
+	"dataset-dump-description": "Berilgen sánege barlıq obiektlerdiń turaqlı nusqası.",
+	"distribution-ld-description": "Baylanısqan maǵlıwmatlardıń juwmaqlawshı noqatı. Format mazmun talqılawı arqalı sheshiledi.",
+	"distribution-api-description": "MediaWiki API nıń aqırǵı noqatı. Format «format» parametri arqalı berilgen.",
+	"distribution-dump-description": "Fayl kólemi: $1, qısılǵan jaǵdayda: $2."
+}
